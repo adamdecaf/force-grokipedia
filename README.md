@@ -17,9 +17,11 @@ https://en.wikipedia.org/wiki/Mr_Blobby_(fish)
 
 Works on links you click from search, chat, or anywhere else. Pause it from the toolbar icon when you need Wikipedia itself.
 
-This is an unpacked Manifest V3 extension. It is not on the Chrome Web Store.
+## Install
 
-## Install in Brave
+[Chrome Web Store](https://chromewebstore.google.com/detail/force-grokipedia/hchcnifcdocjbaekocoofgapjklcmbkl) — works in Chrome, Brave, Edge, and other Chromium browsers.
+
+### Load unpacked (development)
 
 1. Clone this repo:
 
@@ -34,7 +36,7 @@ This is an unpacked Manifest V3 extension. It is not on the Chrome Web Store.
 6. Allow access to `wikipedia.org` and `grokipedia.com` if Brave asks.
 7. Optional: pin the extension from the toolbar, and under **Details** enable **Allow in private**.
 
-Chrome, Edge, and other Chromium browsers use the same steps (`chrome://extensions`, `edge://extensions`).
+Chrome, Edge, and other Chromium browsers use the same steps (`chrome://extensions`, `edge://extensions`). A release zip is on [GitHub Releases](https://github.com/adamdecaf/force-grokipedia/releases).
 
 ## What it redirects
 
