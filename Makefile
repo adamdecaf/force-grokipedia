@@ -5,7 +5,9 @@ ZIP := force-grokipedia-$(VERSION).zip
 FILES := \
 	manifest.json \
 	background.js \
+	urls.js \
 	redirect.js \
+	fallback.js \
 	rules.json \
 	popup.html \
 	popup.css \

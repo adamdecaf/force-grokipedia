@@ -52,5 +52,14 @@
       "regexFilter": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.org/w/index\\.php\\?title=([^&#]+)(?:[&#].*)?$",
       "resourceTypes": ["main_frame"]
     }
+  },
+  {
+    "id": 6,
+    "priority": 1000,
+    "action": { "type": "allow" },
+    "condition": {
+      "regexFilter": "^https?://(?:[a-z0-9-]+\\.)*wikipedia\\.org/.*[?&]force_grokipedia=wiki(?:[&#].*)?$",
+      "resourceTypes": ["main_frame"]
+    }
   }
 ]
